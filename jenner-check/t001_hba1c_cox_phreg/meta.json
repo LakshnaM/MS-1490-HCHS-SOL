@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_hba1c_cox_phreg",
+  "source_file": "HbA1c.sas",
+  "source_blob_sha": "4ab30a581e29e8f65567cf173410addab80a9d34",
+  "source_commit": "276c87cf39a8d574e6fb668bab9e53ae1d090157",
+  "notes": "Categorizes HbA1c/DIABETES4 into DSHBA_CAT, merges with cancer-incidence follow-up by ID, then runs a survey-weighted PROC PHREG Cox model with hazard ratios plus a PROC SQL incidence-rate summary and PROC PRINT, exactly as in HbA1c.sas. The two libname-backed cohort datasets (mylib.MS1490, mylib.ONCOSOL_20240313) are restricted-access and absent from the repo, so they were replaced here with small synthetic DATALINES blocks in the same column shapes; all categorization logic, the merge, and the PHREG model statement are unmodified from the source script."
+}

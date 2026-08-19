@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T08:00:33Z",
+  "_captured_run_id": "r_9f77b12257de446b9f689d1fc99487ec",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.ms1490 (20 rows, 11 columns).",
+    "NOTE: Wrote work.oncosol_20240313 (20 rows, 3 columns).",
+    "NOTE: Wrote work.categorized_hba1c (20 rows, 11 columns).",
+    "NOTE: PROC PHREG data=work.merged_data",
+    "NOTE: Table work.final_summary created."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
