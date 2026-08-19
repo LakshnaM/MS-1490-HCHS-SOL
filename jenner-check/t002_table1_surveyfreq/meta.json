@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_table1_surveyfreq",
+  "source_file": "Table 1 Code.sas",
+  "source_blob_sha": "be3a81398681f95e188b634a23ee83f811badd66",
+  "source_commit": "276c87cf39a8d574e6fb668bab9e53ae1d090157",
+  "notes": "Derives twelve demographic/clinical categorical variables (diabetes status, US-born status, BMI category, heritage group, education, physical activity, age band, sex, smoking/alcohol use, HbA1c category, medication category, HOMA-IR category) then runs a weighted PROC SURVEYFREQ with strata/cluster, exactly as in 'Table 1 Code.sas'. The libname-backed cohort dataset (MYDATA.MS1490) is restricted-access and absent from the repo, so it was replaced with a small synthetic DATALINES block in the same column shape; all categorization logic and the SURVEYFREQ table/weight/strata/cluster statement are unmodified from the source script."
+}

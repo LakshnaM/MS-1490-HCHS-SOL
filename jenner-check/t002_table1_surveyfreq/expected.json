@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T08:00:33Z",
+  "_captured_run_id": "r_45df8b3a7acd4b8ba86795b357950563",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.ms1490 (20 rows, 21 columns).",
+    "NOTE: PROC CONTENTS completed: 20 observations, 21 variables",
+    "NOTE: Wrote work.combined_categorized_data (20 rows, 20 columns).",
+    "NOTE: PROC SURVEYFREQ data=work.combined_categorized_data",
+    "NOTE: PROC SURVEYFREQ completed."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

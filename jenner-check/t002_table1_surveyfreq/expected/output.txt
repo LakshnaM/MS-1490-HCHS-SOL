@@ -1,0 +1,261 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.ms1490
+Observations:  20
+Variables:     21
+
+Variables (in alphabetical order):
+
+  #  Variable                   Type    Len  Format  Label
+---  -------------------------  ----  -----  ------  -----
+  1  AGE                         Num      8          
+  2  ALCOHOL_USE                 Num      8          
+  3  Bkgrd1                      Num      8          
+  4  BMI                         Num      8          
+  5  CIGARETTE_USE               Num      8          
+  6  Diabetes3                   Num      8          
+  7  EDUCATION_C4                Num      8          
+  8  GENDERNUM                   Num      8          
+  9  GPAQ_PAG2008                Num      8          
+ 10  HBA1C_SI                    Num      8          
+ 11  HEIGHT                      Num      8          
+ 12  HOMA_IR                     Num      8          
+ 13  ID                          Num      8          
+ 14  MED_ANTIDIAB                Num      8          
+ 15  MED_INSULIN                 Num      8          
+ 16  MED_METFORMIN               Num      8          
+ 17  PSU_ID                      Num      8          
+ 18  STRAT                       Num      8          
+ 19  US_BORN                     Num      8          
+ 20  WEIGHT_FINAL_EXPANDED       Num      8          
+ 21  WEIGHT_FINAL_NORM_OVERALL   Num      8          
+
+-------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.combined_categorized_data
+Observations:  20
+Variables:     20
+
+Variables (in alphabetical order):
+
+  #  Variable                   Type    Len  Format  Label
+---  -------------------------  ----  -----  ------  -----
+  1  Age_Category               Char      8  $15.    
+  2  Alcohol_Use_Formatted      Char      5          
+  3  BMI_Category               Char      7  $15.    
+  4  Cigarette_Use_Formatted    Char      5          
+  5  Diabetes_Formatted         Char      2          
+  6  Education_Level            Char     14  $30.    
+  7  HBA1C_Category             Char      6  $15.    
+  8  HEIGHT                      Num      8          
+  9  Heritage_Group             Char      9  $30.    
+ 10  HOMA_IR                     Num      8          
+ 11  HOMA_IR_Category           Char      6          
+ 12  ID                          Num      8          
+ 13  Medication_Category        Char     13  $20.    
+ 14  Physical_Activity          Char      8  $20.    
+ 15  PSU_ID                      Num      8          
+ 16  Sex                        Char      6  $7.     
+ 17  STRAT                       Num      8          
+ 18  US_Born_Status             Char      7          
+ 19  WEIGHT_FINAL_EXPANDED       Num      8          
+ 20  WEIGHT_FINAL_NORM_OVERALL   Num      8          
+
+-------------------------------------------------------------------------------
+
+
+                        The SURVEYFREQ Procedure
+
+  Table of Sex by Diabetes_Formatted
+
+Sex           Diabetes_Formatted   Frequency      Wgt Freq     Percent
+----------------------------------------------------------------------
+Female        No                     4          4.28       21.38
+Female        Pr                     3          3.07       15.33
+Female        Di                     3          3.24       16.18
+Male          No                     3          2.91       14.54
+Male          Pr                     3          2.89       14.44
+Male          Di                     4          3.63       18.13
+----------------------------------------------------------------------
+  Table of US_Born_Status by Diabetes_Formatted
+
+US_Born_Status  Diabetes_Formatted   Frequency      Wgt Freq     Percent
+------------------------------------------------------------------------
+US Born       No                     4          3.89       19.43
+US Born       Pr                     2          2.01       10.04
+US Born       Di                     6          5.78       28.87
+Not US        No                     3          3.30       16.48
+Not US        Pr                     4          3.95       19.73
+Not US        Di                     1          1.09        5.44
+------------------------------------------------------------------------
+  Table of Education_Level by Diabetes_Formatted
+
+Education_Level  Diabetes_Formatted   Frequency      Wgt Freq     Percent
+-------------------------------------------------------------------------
+High school   No                     3          3.22       16.08
+High school   Pr                     2          2.07       10.34
+High school   Di                     1          1.09        5.44
+at High school  No                     1          0.92        4.60
+at High school  Pr                     1          0.94        4.70
+at High school  Di                     3          2.72       13.59
+College Gradua  No                     1          1.06        5.29
+College Gradua  Pr                     0          0.00        0.00
+College Gradua  Di                     3          3.06       15.28
+No high school  No                     2          1.99        9.94
+No high school  Pr                     3          2.95       14.74
+No high school  Di                     0          0.00        0.00
+-------------------------------------------------------------------------
+  Table of Physical_Activity by Diabetes_Formatted
+
+Physical_Activity  Diabetes_Formatted   Frequency      Wgt Freq     Percent
+---------------------------------------------------------------------------
+Moderate      No                     4          4.18       20.88
+Moderate      Pr                     1          1.00        5.00
+Moderate      Di                     0          0.00        0.00
+Low Acti      No                     0          0.00        0.00
+Low Acti      Pr                     5          4.96       24.78
+Low Acti      Di                     1          0.91        4.55
+Inactive      No                     0          0.00        0.00
+Inactive      Pr                     0          0.00        0.00
+Inactive      Di                     6          5.96       29.77
+High Act      No                     3          3.01       15.03
+High Act      Pr                     0          0.00        0.00
+High Act      Di                     0          0.00        0.00
+---------------------------------------------------------------------------
+  Table of Cigarette_Use_Formatted by Diabetes_Formatted
+
+Cigarette_Use_Formatted  Diabetes_Formatted   Frequency      Wgt Freq     Percent
+---------------------------------------------------------------------------------
+Never         No                     5          4.99       24.93
+Never         Pr                     2          1.96        9.79
+Never         Di                     1          0.97        4.85
+Forme         No                     0          0.00        0.00
+Forme         Pr                     4          4.00       19.98
+Forme         Di                     3          2.80       13.99
+Curre         No                     2          2.20       10.99
+Curre         Pr                     0          0.00        0.00
+Curre         Di                     3          3.10       15.48
+---------------------------------------------------------------------------------
+  Table of Alcohol_Use_Formatted by Diabetes_Formatted
+
+Alcohol_Use_Formatted  Diabetes_Formatted   Frequency      Wgt Freq     Percent
+-------------------------------------------------------------------------------
+Never         No                     5          4.99       24.93
+Never         Pr                     2          1.96        9.79
+Never         Di                     1          0.97        4.85
+Forme         No                     0          0.00        0.00
+Forme         Pr                     4          4.00       19.98
+Forme         Di                     3          2.80       13.99
+Curre         No                     2          2.20       10.99
+Curre         Pr                     0          0.00        0.00
+Curre         Di                     3          3.10       15.48
+-------------------------------------------------------------------------------
+  Table of Medication_Category by Diabetes_Formatted
+
+Medication_Category  Diabetes_Formatted   Frequency      Wgt Freq     Percent
+-----------------------------------------------------------------------------
+No Medication  No                     7          7.19       35.91
+No Medication  Pr                     1          1.02        5.09
+No Medication  Di                     0          0.00        0.00
+Oral Medicati  No                     0          0.00        0.00
+Oral Medicati  Pr                     5          4.94       24.68
+Oral Medicati  Di                     3          2.91       14.54
+Insulin Only  No                     0          0.00        0.00
+Insulin Only  Pr                     0          0.00        0.00
+Insulin Only  Di                     4          3.96       19.78
+-----------------------------------------------------------------------------
+  Table of HBA1C_Category by Diabetes_Formatted
+
+HBA1C_Category  Diabetes_Formatted   Frequency      Wgt Freq     Percent
+------------------------------------------------------------------------
+Normal        No                     7          7.19       35.91
+Normal        Pr                     0          0.00        0.00
+Normal        Di                     0          0.00        0.00
+Pre-di        No                     0          0.00        0.00
+Pre-di        Pr                     6          5.96       29.77
+Pre-di        Di                     0          0.00        0.00
+Diabet        No                     0          0.00        0.00
+Diabet        Pr                     0          0.00        0.00
+Diabet        Di                     7          6.87       34.32
+------------------------------------------------------------------------
+  Table of BMI_Category by Diabetes_Formatted
+
+BMI_Category  Diabetes_Formatted   Frequency      Wgt Freq     Percent
+----------------------------------------------------------------------
+≤25.0         No                     7          7.19       35.91
+≤25.0         Pr                     0          0.00        0.00
+≤25.0         Di                     0          0.00        0.00
+25.1-30       No                     0          0.00        0.00
+25.1-30       Pr                     6          5.96       29.77
+25.1-30       Di                     2          1.95        9.74
+≥30           No                     0          0.00        0.00
+≥30           Pr                     0          0.00        0.00
+≥30           Di                     5          4.92       24.58
+----------------------------------------------------------------------
+  Table of Heritage_Group by Diabetes_Formatted
+
+Heritage_Group  Diabetes_Formatted   Frequency      Wgt Freq     Percent
+------------------------------------------------------------------------
+Mexican       No                     2          2.08       10.39
+Mexican       Pr                     0          0.00        0.00
+Mexican       Di                     2          1.95        9.74
+Central A     No                     0          0.00        0.00
+Central A     Pr                     2          1.94        9.69
+Central A     Di                     1          0.90        4.50
+Puerto Ri     No                     0          0.00        0.00
+Puerto Ri     Pr                     2          1.98        9.89
+Puerto Ri     Di                     1          1.11        5.54
+Cuban         No                     3          3.06       15.28
+Cuban         Pr                     0          0.00        0.00
+Cuban         Di                     0          0.00        0.00
+Dominican     No                     1          0.92        4.60
+Dominican     Pr                     1          1.05        5.24
+Dominican     Di                     0          0.00        0.00
+South Ame     No                     0          0.00        0.00
+South Ame     Pr                     0          0.00        0.00
+South Ame     Di                     2          2.06       10.29
+More than     No                     1          1.13        5.64
+More than     Pr                     1          0.99        4.95
+More than     Di                     0          0.00        0.00
+Other         No                     0          0.00        0.00
+Other         Pr                     0          0.00        0.00
+Other         Di                     1          0.85        4.25
+------------------------------------------------------------------------
+  Table of Age_Category by Diabetes_Formatted
+
+Age_Category  Diabetes_Formatted   Frequency      Wgt Freq     Percent
+----------------------------------------------------------------------
+46 to 64      No                     4          3.88       19.38
+46 to 64      Pr                     4          3.92       19.58
+46 to 64      Di                     6          5.90       29.47
+Below 45      No                     3          3.31       16.53
+Below 45      Pr                     2          2.04       10.19
+Below 45      Di                     0          0.00        0.00
+65 and a      No                     0          0.00        0.00
+65 and a      Pr                     0          0.00        0.00
+65 and a      Di                     1          0.97        4.85
+----------------------------------------------------------------------
+  Table of HOMA_IR_Category by Diabetes_Formatted
+
+HOMA_IR_Category  Diabetes_Formatted   Frequency      Wgt Freq     Percent
+--------------------------------------------------------------------------
+Normal        No                     6          6.08       30.37
+Normal        Pr                     1          0.99        4.95
+Normal        Di                     0          0.00        0.00
+Elevat        No                     0          0.00        0.00
+Elevat        Pr                     5          4.97       24.83
+Elevat        Di                     0          0.00        0.00
+Signif        No                     0          0.00        0.00
+Signif        Pr                     0          0.00        0.00
+Signif        Di                     7          6.87       34.32
+Not Cl        No                     1          1.11        5.54
+Not Cl        Pr                     0          0.00        0.00
+Not Cl        Di                     0          0.00        0.00
+--------------------------------------------------------------------------
+
